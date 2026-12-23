@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Windows / Office
+desktop.ini
+~$*
+*.docx
+*.pdf
+
+# EndNote knihovna
+*.enl
+*.Data/
+
+# JPred: ponechat jen uloženou stránku s výsledky (JPred <Org>.html)
+Output/SecStrucPrediction/JPred/*/*
+!Output/SecStrucPrediction/JPred/*/JPred *.html
+
+# NetSurfP: ponechat jen JSON (vstup skriptu) a CSV (čitelná tabulka)
+Output/SecStrucPrediction/NetSurf/*/*
+!Output/SecStrucPrediction/NetSurf/*/NetSurf *.json
+!Output/SecStrucPrediction/NetSurf/*/NetSurf *.csv__pycache__/
+*.pyc
+.venv/
+desktop.ini
+~$*
+*.docx
+*.pdf

@@ -1,0 +1,89 @@
+Projekt: /mnt/c/Users/jtrac/OneDrive - VŠCHT/Třeťák/1. semestr/Počítačová chemie/Projekt
+
+=== 1) VÍCENÁSOBNÉ ZAROVNÁNÍ ===
+
+Clustal Omega (délka zarovnání 567)
+         E. coli – S. cerevisiae  identita  20.1 %  (338 zarovnaných pozic)
+         E. coli – H. sapiens     identita  21.2 %  (392 zarovnaných pozic)
+   S. cerevisiae – H. sapiens     identita  53.9 %  (380 zarovnaných pozic)
+
+MAFFT L-INS-i (délka zarovnání 567)
+         E. coli – S. cerevisiae  identita  20.9 %  (359 zarovnaných pozic)
+         E. coli – H. sapiens     identita  22.8 %  (394 zarovnaných pozic)
+   S. cerevisiae – H. sapiens     identita  56.3 %  (380 zarovnaných pozic)
+
+Shoda Clustal Omega × MAFFT (páry reziduí zarovnané shodně):
+         E. coli – H. sapiens     239 / 394 (61 %)
+         E. coli – S. cerevisiae  247 / 359 (69 %)
+      H. sapiens – S. cerevisiae  348 / 380 (92 %)
+
+Motivy – Clustal Omega:
+  HIGH  E. coli: PTADSLHLGH  S. cerevisiae: PTG-RPHCGY  H. sapiens: TTG-KPHVAY
+  KMSKS E. coli: KFGKT  S. cerevisiae: KMSAS  H. sapiens: KMSSS
+  GGxDQ E. coli: GGSDQ  S. cerevisiae: GGVDQ  H. sapiens: GGIDQ
+  Rezidua vázající Tyr (UniProt) – na co jsou zarovnána:
+    E. coli Y37  ->  S. cerevisiae Y43, H. sapiens Y39
+    E. coli Y175  ->  S. cerevisiae Y170, H. sapiens Y166
+    E. coli Q179  ->  S. cerevisiae Q174, H. sapiens Q170
+    S. cerevisiae Y43  ->  E. coli Y37, H. sapiens Y39
+    S. cerevisiae Y170  ->  E. coli Y175, H. sapiens Y166
+    S. cerevisiae Q174  ->  E. coli Q179, H. sapiens Q170
+    S. cerevisiae D177  ->  E. coli D182, H. sapiens D173
+    S. cerevisiae Q192  ->  E. coli Q201, H. sapiens Q188
+    H. sapiens Y39  ->  E. coli Y37, S. cerevisiae Y43
+    H. sapiens Y166  ->  E. coli Y175, S. cerevisiae Y170
+    H. sapiens Q170  ->  E. coli Q179, S. cerevisiae Q174
+    H. sapiens D173  ->  E. coli D182, S. cerevisiae D177
+    H. sapiens Q188  ->  E. coli Q201, S. cerevisiae Q192
+
+Motivy – MAFFT L-INS-i:
+  HIGH  E. coli: PTADSLHLGH  S. cerevisiae: PTGRP-HCGY  H. sapiens: TTGKP-HVAY
+  KMSKS E. coli: KFGKT  S. cerevisiae: KMSAS  H. sapiens: KMSSS
+  GGxDQ E. coli: GGSDQ  S. cerevisiae: GGVDQ  H. sapiens: GGIDQ
+  Rezidua vázající Tyr (UniProt) – na co jsou zarovnána:
+    E. coli Y37  ->  S. cerevisiae Y43, H. sapiens Y39
+    E. coli Y175  ->  S. cerevisiae Y170, H. sapiens Y166
+    E. coli Q179  ->  S. cerevisiae Q174, H. sapiens Q170
+    S. cerevisiae Y43  ->  E. coli Y37, H. sapiens Y39
+    S. cerevisiae Y170  ->  E. coli Y175, H. sapiens Y166
+    S. cerevisiae Q174  ->  E. coli Q179, H. sapiens Q170
+    S. cerevisiae D177  ->  E. coli D182, H. sapiens D173
+    S. cerevisiae Q192  ->  E. coli Q201, H. sapiens Q188
+    H. sapiens Y39  ->  E. coli Y37, S. cerevisiae Y43
+    H. sapiens Y166  ->  E. coli Y175, S. cerevisiae Y170
+    H. sapiens Q170  ->  E. coli Q179, S. cerevisiae Q174
+    H. sapiens D173  ->  E. coli D182, S. cerevisiae D177
+    H. sapiens Q188  ->  E. coli Q201, S. cerevisiae Q192
+
+=== 2) PREDIKCE SEKUNDÁRNÍ STRUKTURY ===
+  E. coli        424 aa | JPred H/E/C 44/10/46 % | NetSurfP H/E/C 48/15/37 % | shoda 83.3 %
+  S. cerevisiae  394 aa | JPred H/E/C 49/9/42 % | NetSurfP H/E/C 49/9/42 % | shoda 73.9 %
+  H. sapiens     528 aa | JPred H/E/C 42/12/46 % | NetSurfP H/E/C 39/18/43 % | shoda 76.5 %
+
+Vybrané úseky (průměrná neuspořádanost NetSurfP; zastoupení H/E/C):
+  E. coli        357–414 doména S4        disorder 0.02 | JPred 33/19/48 % | NetSurfP 34/26/40 %
+  S. cerevisiae  348–394 C-konec (NLS)    disorder 0.76 | JPred 83/0/17 % | NetSurfP 13/0/87 %
+  H. sapiens     339–363 linker           disorder 0.65 | JPred 0/0/100 % | NetSurfP 8/0/92 %
+  H. sapiens     364–468 doména EMAP-II   disorder 0.02 | JPred 22/25/53 % | NetSurfP 7/41/52 %
+
+=== 3) DSSP (PyDSSP) ===
+  E. coli        tyrtRNA_EColi.cif řetězec A: 318 reziduí, záměn vůči UniProt 2, H/E/C 53/9/38 %
+                 nevymodelováno: 1–4, 323–424
+  S. cerevisiae  tyrtRNA_Yeast.cif řetězec X: 339 reziduí, záměn vůči UniProt 0, H/E/C 54/12/35 %
+                 nevymodelováno: 1–7, 224–233, 357–394
+  H. sapiens     tyrtRNA_HSapiens.cif řetězec A: 330 reziduí, záměn vůči UniProt 1, H/E/C 55/12/34 %
+                 nevymodelováno: 1–3, 221–229, 343–528
+
+=== 4) HODNOCENÍ ===
+Q3 vůči DSSP (jen vymodelovaná rezidua):
+  E. coli        n=318 | JPred Q3 83.0 % (záchyt vláken 76 %) | NetSurfP Q3 87.1 % (záchyt vláken 90 %)
+  S. cerevisiae  n=339 | JPred Q3 78.2 % (záchyt vláken 72 %) | NetSurfP Q3 91.2 % (záchyt vláken 79 %)
+  H. sapiens     n=330 | JPred Q3 75.5 % (záchyt vláken 59 %) | NetSurfP Q3 90.3 % (záchyt vláken 90 %)
+
+Konzervace sekundární struktury v homologním jádru (sloupce 1–367 zarovnání Clustal Omega):
+  DSSP      E. coli–S. cerevisiae 67.8 % | E. coli–H. sapiens 68.9 % | S. cerevisiae–H. sapiens 95.3 %
+  NetSurfP  E. coli–S. cerevisiae 68.1 % | E. coli–H. sapiens 69.3 % | S. cerevisiae–H. sapiens 93.7 %
+  JPred     E. coli–S. cerevisiae 63.1 % | E. coli–H. sapiens 70.6 % | S. cerevisiae–H. sapiens 85.9 %
+
+Obrázek uložen: /mnt/c/Users/jtrac/OneDrive - VŠCHT/Třeťák/1. semestr/Počítačová chemie/Projekt/Output/Analyza/sekundarni_struktura_na_MSA.png
+Textový výstup uložen: /mnt/c/Users/jtrac/OneDrive - VŠCHT/Třeťák/1. semestr/Počítačová chemie/Projekt/Output/Analyza/vystup_analyzy.txt
