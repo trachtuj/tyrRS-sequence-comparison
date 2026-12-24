@@ -9,7 +9,7 @@ tyrosyl-tRNA syntetáz (TyrRS) z *E. coli*, *S. cerevisiae* a *H. sapiens*.
 Data/       sekvence z UniProtKB (P0AGJ9, P36421, P54577) a struktury z PDB (1VBN, 2DLC, 5THL)
 Output/
   MSA/                 zarovnání Clustal Omega 1.2.4 a MAFFT 7.511 (L-INS-i), soubory z Jalview
-  SecStrucPrediction/  predikce JPred4 (HTML) a NetSurfP-3.0 (JSON, CSV)
+  SecStrucPrediction/  predikce JPred4 (HTML) a NetSurfP-3.0 (JSON)
   Analyza/             výstupy skriptu (obrázek, textový výstup)
 Skripty/    analyza_tyrrs.py, Pipfile, Pipfile.lock
 ```
